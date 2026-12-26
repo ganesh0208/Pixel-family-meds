@@ -1,6 +1,6 @@
 # Pixel Family Meds
 
-A React Native (Expo SDK 58) app for tracking daily family medicine and vitamin schedules with lightweight RPG progression and Supabase sync.
+A React Native app for tracking daily family medicine and vitamin schedules with lightweight RPG progression and Supabase sync.
 
 Each family member creates their own account, joins a shared family group with an invite code, and checks off their own daily doses while keeping an eye on everyone else's progress.
 
